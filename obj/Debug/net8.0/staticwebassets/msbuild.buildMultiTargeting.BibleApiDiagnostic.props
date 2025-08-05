@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\BibleApiDiagnostic.props" />
+</Project>
